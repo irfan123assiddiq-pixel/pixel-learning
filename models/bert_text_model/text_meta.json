@@ -1,0 +1,10 @@
+{
+  "class_names": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "max_length": 128,
+  "architecture": "DistilBertForSequenceClassification",
+  "converted_from": "TFDistilBertForSequenceClassification"
+}

@@ -1,0 +1,15 @@
+[project]
+name = "assignment-modul6"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Muhammad Irfan Assiddiq", email = "irfan123assiddiq@gmail.com"},
+]
+dependencies = ["streamlit>=1.65.0", "pandas>=2.3.3", "numpy>=2.2.6", "scikit-learn>=1.7.2", "joblib>=1.6.0", "pillow>=12.3.0", "tensorflow>=2.22.0", "tf-keras>=2.22.0", "transformers<5", "torch>=2.14.1", "pytorch-tabnet>=4.1.0"]
+requires-python = ">=3.12,<3.14"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false

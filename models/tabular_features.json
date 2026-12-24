@@ -1,0 +1,113 @@
+{
+  "target_col": "income_>50K",
+  "class_names": [
+    "<=50K",
+    ">50K"
+  ],
+  "feature_cols": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "educational-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "gender",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country"
+  ],
+  "numeric_cols": [
+    "age",
+    "workclass",
+    "fnlwgt",
+    "education",
+    "educational-num",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "gender",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week",
+    "native-country"
+  ],
+  "categorical_cols": [],
+  "cat_mappings": {},
+  "numeric_stats": {
+    "age": {
+      "min": 17.0,
+      "max": 90.0,
+      "median": 37.0
+    },
+    "workclass": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 3.0
+    },
+    "fnlwgt": {
+      "min": 13492.0,
+      "max": 1490400.0,
+      "median": 178100.0
+    },
+    "education": {
+      "min": 0.0,
+      "max": 15.0,
+      "median": 11.0
+    },
+    "educational-num": {
+      "min": 1.0,
+      "max": 16.0,
+      "median": 10.0
+    },
+    "marital-status": {
+      "min": 0.0,
+      "max": 6.0,
+      "median": 2.0
+    },
+    "occupation": {
+      "min": 0.0,
+      "max": 13.0,
+      "median": 6.0
+    },
+    "relationship": {
+      "min": 0.0,
+      "max": 5.0,
+      "median": 1.0
+    },
+    "race": {
+      "min": 0.0,
+      "max": 4.0,
+      "median": 4.0
+    },
+    "gender": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0
+    },
+    "capital-gain": {
+      "min": 0.0,
+      "max": 99999.0,
+      "median": 0.0
+    },
+    "capital-loss": {
+      "min": 0.0,
+      "max": 4356.0,
+      "median": 0.0
+    },
+    "hours-per-week": {
+      "min": 1.0,
+      "max": 99.0,
+      "median": 40.0
+    },
+    "native-country": {
+      "min": 0.0,
+      "max": 40.0,
+      "median": 38.0
+    }
+  }
+}

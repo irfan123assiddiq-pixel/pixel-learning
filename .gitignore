@@ -1,0 +1,14 @@
+# Virtual environment & cache Python
+.venv/
+__pycache__/
+*.pyc
+.pdm-python
+.pdm-build/
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# File sementara / dataset mentah (opsional)
+*.zip
+!models/tabnet_model.zip
